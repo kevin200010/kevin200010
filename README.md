@@ -64,7 +64,7 @@ Building production-grade AI systems that scale — from agentic LLM platforms t
 ## 👨‍💻 Projects & Writing
 
 - 👨‍💻 **All Projects:**  
-  👉 https://kevin200010.github.io/Kevin-Patel.github.io/
+  👉 https://kevin200010.github.io/
 
 - 📝 **Articles & Blogs:**  
   👉 https://medium.com/@kevin18patel
