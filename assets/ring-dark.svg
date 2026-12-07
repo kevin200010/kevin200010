@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="320" viewBox="0 0 800 320" role="img" aria-label="Time to first token for a 32,598-token RAG prompt falls from 27.9 s on 1 device to 3.8 s on 8 devices with zigzag Ring Attention">
+<style>.mono{font-family:ui-monospace,"JetBrains Mono",SFMono-Regular,Menlo,Consolas,monospace}.serif{font-family:"Instrument Serif",Georgia,serif}
+.bar{transform-box:fill-box;transform-origin:left;animation:g 1.2s cubic-bezier(.22,1,.36,1) both}@keyframes g{from{transform:scaleX(0)}}@media (prefers-reduced-motion:reduce){.bar{animation:none}}</style>
+<rect width="800" height="320" rx="16" fill="#101217" stroke="#242831"/>
+<text x="40" y="44" class="serif" font-size="24" fill="#eceef1">Time to first token · 32,598-token RAG prompt</text>
+<g class="mono" font-size="11"><rect x="560" y="290" width="12" height="8" rx="2" fill="#7cf0c5"/><text x="578" y="298" fill="#9499a6">zigzag</text><rect x="640" y="290" width="12" height="8" rx="2" fill="#9499a6" fill-opacity="0.45"/><text x="658" y="298" fill="#9499a6">contiguous</text>
+<text x="40" y="298" fill="#9499a6">Qwen3-4B · MLX · Apple M5 Pro</text></g>
+<g class="mono" font-size="12"><text x="40" y="86" fill="#9499a6">1 device</text>
+<rect x="150" y="70" width="560" height="12" rx="6" fill="#242831" fill-opacity="0.5"/><rect class="bar" style="animation-delay:0.0s" x="150" y="70" width="558.4" height="12" rx="6" fill="#7cf0c5"/>
+<text x="760" y="81" fill="#eceef1" text-anchor="end">27.9s</text>
+<rect x="150" y="88" width="560" height="12" rx="6" fill="#242831" fill-opacity="0.5"/><rect class="bar" style="animation-delay:0.1s" x="150" y="88" width="558.4" height="12" rx="6" fill="#9499a6" fill-opacity="0.45"/>
+<text x="760" y="99" fill="#9499a6" text-anchor="end">27.9s</text><text x="40" y="144" fill="#9499a6">2 devices</text>
+<rect x="150" y="128" width="560" height="12" rx="6" fill="#242831" fill-opacity="0.5"/><rect class="bar" style="animation-delay:0.15s" x="150" y="128" width="304.4" height="12" rx="6" fill="#7cf0c5"/>
+<text x="760" y="139" fill="#eceef1" text-anchor="end">15.2s</text>
+<rect x="150" y="146" width="560" height="12" rx="6" fill="#242831" fill-opacity="0.5"/><rect class="bar" style="animation-delay:0.25s" x="150" y="146" width="363.8" height="12" rx="6" fill="#9499a6" fill-opacity="0.45"/>
+<text x="760" y="157" fill="#9499a6" text-anchor="end">18.2s</text><text x="40" y="202" fill="#9499a6">4 devices</text>
+<rect x="150" y="186" width="560" height="12" rx="6" fill="#242831" fill-opacity="0.5"/><rect class="bar" style="animation-delay:0.3s" x="150" y="186" width="148.4" height="12" rx="6" fill="#7cf0c5"/>
+<text x="760" y="197" fill="#eceef1" text-anchor="end">7.4s</text>
+<rect x="150" y="204" width="560" height="12" rx="6" fill="#242831" fill-opacity="0.5"/><rect class="bar" style="animation-delay:0.4s" x="150" y="204" width="202.0" height="12" rx="6" fill="#9499a6" fill-opacity="0.45"/>
+<text x="760" y="215" fill="#9499a6" text-anchor="end">10.1s</text><text x="40" y="260" fill="#9499a6">8 devices</text>
+<rect x="150" y="244" width="560" height="12" rx="6" fill="#242831" fill-opacity="0.5"/><rect class="bar" style="animation-delay:0.44999999999999996s" x="150" y="244" width="76.6" height="12" rx="6" fill="#7cf0c5"/>
+<text x="760" y="255" fill="#eceef1" text-anchor="end">3.8s</text>
+<rect x="150" y="262" width="560" height="12" rx="6" fill="#242831" fill-opacity="0.5"/><rect class="bar" style="animation-delay:0.5499999999999999s" x="150" y="262" width="112.6" height="12" rx="6" fill="#9499a6" fill-opacity="0.45"/>
+<text x="760" y="273" fill="#9499a6" text-anchor="end">5.6s</text></g>
+</svg>
